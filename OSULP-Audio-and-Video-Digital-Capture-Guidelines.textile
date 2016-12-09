@@ -7,6 +7,7 @@ The Digital Production Unit has the capacity to clean, repair, and digitally cap
 • MiniDV
 
 Video suite equipment/software:
+
 • JVC SR-S365U
 • Sony VO-9850
 • Sony UVW-1800
@@ -38,7 +39,9 @@ To reformat audiotape-based materials, the DPU works with professional vendors.
 Encoding Specifications
 
 Video
+
 Preservation Master File for an Analog Video Source: This file serves as the highest-quality archival master that will be maintained in perpetuity for creating reproductions of the original recording. 
+
 • Wrapper: Matroska
 • Codec: FFV1 
 • Uncompressed 10-bit 4:2:2 (8-bit 4:2:2 for VHS materials)
@@ -51,6 +54,7 @@ Preservation Master File for an Analog Video Source: This file serves as the hig
 • Approximate file size: 50 GB per/hr 
  
 Preservation Master File for a Digital Video Source: This file serves as the highest-quality archival master that will be maintained in perpetuity for creating reproductions of the original recording. The goal is to match the original resolution and encoding specs as closely as possible, if not exactly. 
+
 For example, a DV source is captured as:
 • Wrapper: QuickTime
 • NTSC, 4:1:1, 8 bit
@@ -60,6 +64,7 @@ For example, a DV source is captured as:
 • Approximate file size: 12 GB per/hr.
  
 Access Master Files: This file serves as a high-quality version of the master.
+
 • Wrapper: QuickTime
 • Frame size: as in original recording
 • Video format: H.264/MPEG-4 AVC (.m4v)
@@ -67,7 +72,9 @@ Access Master Files: This file serves as a high-quality version of the master.
 • Audio: AAC, 192 kbps, 2 Channels @ 44.1 kHz
 
 Audio
+
 Preservation Master File for an Analog Audio Source: This file serves as the highest-quality archival master that will be maintained in perpetuity for creating reproductions of the original recording. 
+
 • BWF (Broadcast Wave Format)
 • Encoded to Linear Pulse Code Modulation (LPCM)
 • Sampling frequency: 96 kHz
