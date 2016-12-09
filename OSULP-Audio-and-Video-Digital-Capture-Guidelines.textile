@@ -1,5 +1,3 @@
-Center for Digital Scholarship and Services > Audio and Video Digital Capture Guidelines > IMG_9664.JPG.jpg
-Analog Video Tape
 The Digital Production Unit has the capacity to clean, repair, and digitally capture the following broadcast and consumer videocassette formats:
 
 • VHS (including S-VHS, VHS-C, and Extended Play)
@@ -7,6 +5,7 @@ The Digital Production Unit has the capacity to clean, repair, and digitally cap
 • Betacam 
 • DVCPRO
 • MiniDV
+
 Video suite equipment/software:
 • JVC SR-S365U
 • Sony VO-9850
@@ -27,12 +26,17 @@ Video suite equipment/software:
 • QuickTime Pro
 • QCTools
 • FFmpeg
+
 To reformat original recordings in open reel formats (2" Quad, 1" Type C, Sony EIAJ, etc.), the DPU works with professional vendors. Tapes are cleaned as needed prior to digital capture. Repairs and other treatments may also be carried out in order to address the adverse effects of aging, degradation or damage to the original media and to ensure optimal signal capture during the encoding process.
+
 Motion Picture Film
 To reformat motion picture materials, the DPU works with professional vendors that provide 2K/4K scanning services.
+
 Analog Audio Tape
 To reformat audiotape-based materials, the DPU works with professional vendors.
+
 Encoding Specifications
+
 Video
 Preservation Master File for an Analog Video Source: This file serves as the highest-quality archival master that will be maintained in perpetuity for creating reproductions of the original recording. 
 • Wrapper: Matroska
@@ -61,6 +65,7 @@ Access Master Files: This file serves as a high-quality version of the master.
 • Video format: H.264/MPEG-4 AVC (.m4v)
 • Video bitrate: 800 kbps - 8000 kbps (variable and customizable)
 • Audio: AAC, 192 kbps, 2 Channels @ 44.1 kHz
+
 Audio
 Preservation Master File for an Analog Audio Source: This file serves as the highest-quality archival master that will be maintained in perpetuity for creating reproductions of the original recording. 
 • BWF (Broadcast Wave Format)
